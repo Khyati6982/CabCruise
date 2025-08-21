@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>CabCruise Booking</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h2>Book Your Cab</h2>
+        <form id="bookingForm">
+            <label for="name">Passenger Name</label>
+            <input type="text" id="name" required>
+
+            <label for="email">Email</label>
+            <input type="email" id="email" required>
+
+            <label for="phone">Phone Number</label>
+            <input type="text" id="phone" required>
+
+            <label for="source">From</label>
+            <select id="source" required>
+                <option value="">--Select Source--</option>
+                <option value="Gadag">Gadag</option>
+                <option value="Hubli">Hubli</option>
+                <option value="Bengaluru">Bengaluru</option>
+                <option value="Mysuru">Mysuru</option>
+                <option value="Delhi">Delhi</option>
+                <option value="Agra">Agra</option>
+                <option value="Mumbai">Mumbai</option>
+                <option value="Pune">Pune</option>
+            </select>
+
+            <label for="destination">Destination</label>
+            <select id="destination" required>
+                <option value="">--Select Destination--</option>
+                <option value="Gadag">Gadag</option>
+                <option value="Hubli">Hubli</option>
+                <option value="Bengaluru">Bengaluru</option>
+                <option value="Mysuru">Mysuru</option>
+                <option value="Delhi">Delhi</option>
+                <option value="Agra">Agra</option>
+                <option value="Mumbai">Mumbai</option>
+                <option value="Pune">Pune</option>
+            </select>
+
+            <label for="travelDate">Travel Date</label>
+            <input type="date" id="travelDate" required>
+
+            <button type="submit">Book Now</button>
+            <div class="success" id="successMsg"></div> 
+        </form>
+        <a href="home.html"><button type="button" style="background-color:red">Back to Home</button></a> 
+    </div>
+
+    <script src="booking.js"></script>
+</body>
+</html>

@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Booking Summary</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h2>Booking Summary</h2>
+        <div id="summaryBox">
+            <p><strong>Passenger Name:</strong> <span id="name"></span></p>
+            <p><strong>From:</strong> <span id="source"></span></p>
+            <p><strong>To:</strong> <span id="destination"></span></p>
+            <p><strong>Travel Date:</strong> <span id="travelDate"></span></p>
+            <p><strong>Fare:</strong> ₹<span id="fare"></span></p>
+        </div>
+        <a href="booking.html"><button>Book Another Cab</button></a>
+        <a href="home.html"><button style="background-color:red">Go to Home</button></a>
+    </div>
+
+    <script>
+        const summary = JSON.parse(localStorage.getItem("bookingSummary"));
+
+        if (summary) {
+            document.getElementById("name").innerText = summary.name;
+            document.getElementById("source").innerText = summary.source;
+            document.getElementById("destination").innerText = summary.destination;
+            document.getElementById("travelDate").innerText = summary.travelDate;
+            document.getElementById("fare").innerText = summary.fare;
+        } else {
+            document.getElementById("summaryBox").innerText = "No booking data found.";
+        }
+    </script>
+</body>
+</html>
